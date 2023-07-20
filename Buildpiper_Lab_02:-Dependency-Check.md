@@ -1,10 +1,10 @@
-# Dependecy Check
+# Dependency Check
 
 Oops!!! We failed to run a successful build in the previous lab. As there is a saying, it is good to have a dependencies first before building the application.
 
 ## Let's Begin
 
-In this section of the lab, we'll get the required dependecies before building our application.
+In this section of the lab, we'll create the dependecies download step.
 
 **Step 1:-** Click on your teamname application then go to `Job Templates` and click on `Edit` button.
 
