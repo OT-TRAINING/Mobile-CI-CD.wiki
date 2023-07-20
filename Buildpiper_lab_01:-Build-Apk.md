@@ -26,7 +26,7 @@ In this section we will create the job template.
 
 **Step 6:-** Add the following steps in your job template.
 
-![Screenshot 2023-07-20 171405](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/4a9cac23-1c35-4697-9298-b870f651f422)&nbsp;
+![Screenshot 2023-07-20 175924](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/b9d89a25-10ab-46ad-9f40-4dfa843c3791)
 
 **Step 7:-** You can add the custom values for any of your selected steps. You can follow the example below for slack notification.
 
