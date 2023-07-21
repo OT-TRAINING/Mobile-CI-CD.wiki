@@ -22,9 +22,13 @@ In this section of the lab, we'll add the build apk step.
 
 - flutter build-apk: We are using it for building our apk package. For configuring it, edit the step:
 
-INSTRUCTION: build apk<br />
-WORKSPACE: /bp/workspace<br />
-PUB_CACHE: /bp/workspace/.pub-cache<br />
+```
+INSTRUCTION: build apk
+
+WORKSPACE: /bp/workspace
+
+PUB_CACHE: /bp/workspace/.pub-cache
+```
 
 **Note:-** Follow the below image for rearranging the step.
 
