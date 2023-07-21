@@ -24,6 +24,10 @@ Linting is the process of analyzing and checking source code for potential error
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/d4fc066d-cc1d-4dd8-b4d7-3a9a01ffe31e)&nbsp;
 
+**Step 3:-** Add the `flutter step` in your job template.
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/54a420b9-9848-4473-80e7-f5a54b7110c2)&nbsp;
+
 ## Unit Test
 
 Unit testing is a software testing technique that involves testing individual units or components of a software application in isolation.
@@ -51,7 +55,7 @@ See the instruction for differentiating every flutter step.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/fd8e4cd9-7e1d-4d3f-baa3-b0420816ae2c)&nbsp;
 
-**Step 3:-** Now trigger the build.
+**Step 4:-** Now trigger the build.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/352e4cde-ff56-482a-90b9-5d82bb4c619e)&nbsp;
 
