@@ -1,5 +1,13 @@
-# Build Apk
-Before proceeding for Apk build, it is a must to have the job template.
+# Installing Dependencies
+Before proceeding, it is required to have the job template for installing dependencies.
+
+Prerequisites
+
+- Team-Application
+
+- Job Template
+
+- Setup Service
 
 ## Let's Begin
 In this section we will create the job template. 
@@ -26,11 +34,22 @@ In this section we will create the job template.
 
 **Step 6:-** Add the following steps in your job template.
 
-![Screenshot 2023-07-20 175924](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/b9d89a25-10ab-46ad-9f40-4dfa843c3791)
+- Gitleaks: We are using it for scanning the entire Git history of a repository to find instances where sensitive information, such as passwords, API keys, access tokens, and other confidential data, might have been unintentionally committed. For configuring it, edit the step:
 
-**Step 7:-** You can add the custom values for any of your selected steps. You can follow the example below for slack notification.
+WORKSPACE: /bp/workspace<br />
+FORMAT_ARG: json<br />
+OUTPUT_ARG: gitleaks.json<br />
+SLEEP_DURATION: 5s<br />
 
-![Screenshot 2023-07-19 203910](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/65bb2cb7-d9fa-4bea-9db6-682f323dd350)&nbsp;
+- flutter pub get: We are using it for installing the required dependencies for apk package. For configuring it, edit the step:
+
+INSTRUCTION: build apk<br />
+WORKSPACE: /bp/workspace<br />
+PUB_CACHE: /bp/workspace/.pub-cache<br />
+
+**Note:-** Follow the below image for rearranging the step.
+
+![Screenshot 2023-07-21 120405](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/1bd10d1d-67c8-412f-9951-510a1b92b36b)
 
 ## Follow the steps below for onboarding the application.
 
@@ -52,7 +71,7 @@ In this section we will create the job template.
 
 - Select Job Template: <yourtemplatename>
 
-![Screenshot 2023-06-23 001705](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/cf532688-5739-4a00-b1fe-ba9d686d2832)&nbsp;
+![Screenshot 2023-07-21 120521](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/be22a923-e30e-4e1a-944f-a78a41adcd0e)
 
 Step 4: Click on `Save and Continue`.
 
@@ -88,10 +107,10 @@ Step 4: Click on `Save and Continue`.
 
 - Click on Build Button and then Trigger Build.
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/f86fb02a-7d67-4eb9-9cbb-750451138cb4)&nbsp;
+![Screenshot 2023-06-23 003631](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/12c2f2b3-302f-47b8-911b-d27bc23be407)&nbsp;
 
 - Scroll down and click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image.
 
-![Screenshot 2023-06-23 040640](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/a2d39346-a755-4e15-8d7e-7207cad91d6c)&nbsp;
+![Screenshot 2023-06-23 004059](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/68c89466-e03b-478c-99b7-171624024296)&nbsp;
 
 ## Stay Tuned!!! follow lab 2 for more updates.....
