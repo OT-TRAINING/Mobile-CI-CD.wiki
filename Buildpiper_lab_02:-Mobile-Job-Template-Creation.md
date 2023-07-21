@@ -37,6 +37,7 @@ In this section we will create the job template.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/c93a78c9-c912-422a-9ca7-46eaa7473d3b)&nbsp;
 
+## Cloning
 After removing the Jobs. Your template would look like this.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/cfd18c4f-6827-40cf-bc33-4338f8841e2c)&nbsp;
