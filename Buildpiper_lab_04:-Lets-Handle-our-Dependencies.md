@@ -1,14 +1,17 @@
-As we are excited enough to see the outcome of this workshop.
+In our Previous Lab we have secured our codebase Now in this lab lets Handle our Dependencies...
 
-Prerequisites
+Prerequisites for this Lab:-
 
-- Team-Application
+- Successful completion of lab 3.
 
-- Job Template
+**What do we mean by Dependencies?**
 
-- Setup Service
+A software dependency is a relationship between software components where one component relies on the other to work properly. For example, if a software application uses a library to query a database, the application depends on that library.
 
 ## Let's Begin
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/d8ecf8ff-2396-474f-9325-25db266dd9bd)
+
 
 In this section of the lab, we'll publish our Apk in workspace.
 
