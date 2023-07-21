@@ -1,4 +1,3 @@
-# Build Apk
 
 As test cases have been passed, we are ready to build our Apk.
 
