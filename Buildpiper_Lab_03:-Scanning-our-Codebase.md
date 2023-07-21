@@ -21,13 +21,17 @@ Gitleaks is an open-source SAST (static application security testing) command li
 **Step 3:-** Let's configure the Gitleaks Step and to do so add the following instructions and click on `Save`.
 
 ```
-WORKSPACE: /bp/workspace<br />
-FORMAT_ARG: json<br />
-OUTPUT_ARG: gitleaks.json<br />
-SLEEP_DURATION: 5s<br />
+WORKSPACE: /bp/workspace
+FORMAT_ARG: json
+OUTPUT_ARG: gitleaks.json
+SLEEP_DURATION: 5s
 ```
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/47456364-e17c-48c8-8f11-76108c4565cc)&nbsp;
 
-Perfect Lets Run Our Job and see what happens..
+**Perfect Lets Run Our Job and see what happens..**
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/5ab7bc9c-c780-433e-9804-7cee71702010)
+
+**No Imposter Found Hurraayyy!!!!!**
 
