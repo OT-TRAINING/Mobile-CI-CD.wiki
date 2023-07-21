@@ -1,10 +1,16 @@
-Before proceeding, it is required to have the job template for installing dependencies so that we can perform the Mobile CI.
+## Let's Begin
+
+In this lab, we will be installing all the dependencies which are required for building our Mobile Application.
 
 Prerequisites
 
 - Team-Application
 
-## Let's Begin
+## Before proceeding further, let's understand what Job Template is?<br />
+
+**Job Template (also known as Powerhouse of Buildpiper) is a set of logical operations which we define to perform the CI/CD.**
+
+
 In this section we will create the job template. 
 
 **Step 1:-** Use provided Buildpiper credentials to `Sign In`.
@@ -22,6 +28,12 @@ In this section we will create the job template.
 **Step 4:-** Once template is created, click on `Edit` button. By this way, you can able to add/configure new steps in a job template.
 
 ![Screenshot 2023-07-19 193120](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/d1eb9a69-64c0-4848-a949-bd65c5d602ca)&nbsp;
+
+**Note:-** Whenever we create a new Job Template it comes with default set of steps as you can see it below. For this application, we need to remove certain steps.
+
+- build_image 
+
+- push_image
 
 **Step 5:-** Click on `Add new step`.
 
@@ -48,7 +60,7 @@ INSTRUCTION: build apk<br />
 WORKSPACE: /bp/workspace<br />
 PUB_CACHE: /bp/workspace/.pub-cache<br />
 
-**Note:-** Always when an application has been provided. It comes up with the default template. For this application, we need to remove build image and push image step and follow the below image for rearranging the step.
+ and follow the below image for rearranging the step.
 
 ![Screenshot 2023-07-21 174916](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/f9cd37a4-dfa3-4f09-a2fe-429d3b6fa135)&nbsp;
 
