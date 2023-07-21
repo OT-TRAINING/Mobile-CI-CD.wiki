@@ -4,7 +4,7 @@ Prerequisites
 
 - Successful completion of Lab 4
 
-## Let's Begin
+Let's Begin
 
 In this section of the lab, we'll add the test step for our application.
 
@@ -51,4 +51,4 @@ See the instruction for differentiating every flutter step.
 
 **Step 3:-** Now trigger the build.
 
-## Hurrayy!!! Successfully Test Job Triggered.....
+Hurrayy!!! Successfully Test Job Triggered.....
