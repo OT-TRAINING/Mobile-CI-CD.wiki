@@ -1,6 +1,14 @@
-# Dependency Check
+# Build Apk
 
-Oops!!! We failed to run a successful build in the previous lab. As there is a saying, it is good to have a dependencies first before building the application.
+As test cases have been passed, we are ready to build our Apk.
+
+Prerequisites
+
+- Team-Application
+
+- Job Template
+
+- Setup Service
 
 ## Let's Begin
 
@@ -16,4 +24,4 @@ In this section of the lab, we'll create the dependecies download step.
 
 **Step 3:-** Now trigger the build.
 
-## Hurrayy!!! Successfully Job Triggered. Now, shouldn't we perform the testing of our application???    Yes, Refer to lab 3 then....
+## Hurrayy!!! Successfully Triggered.....
