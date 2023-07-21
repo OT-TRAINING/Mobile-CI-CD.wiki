@@ -20,7 +20,7 @@ We have a Step created in our Ecosystem which will Gather and install all the re
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/b333afb7-0df5-47e8-8856-cf3684ac38b8)
 
-**Step 3:-** Let's configure the flutter step and to do so just select **pub get** from the drop down and click on Save.
+**Step 3:-** Let's configure the flutter step and to do so just select `pub get` from the drop down and click on Save.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/e903a40f-ebb3-4acc-8e6f-7dad0d2c10e5)
 
