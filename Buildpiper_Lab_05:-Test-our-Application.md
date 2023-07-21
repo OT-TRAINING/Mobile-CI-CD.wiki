@@ -1,4 +1,4 @@
-Wouldn't be that great to test our code first before building our Apk.
+Wouldn't be that great to lint and test our code first before building our Apk.
 
 Prerequisites
 
@@ -14,19 +14,21 @@ In this section of the lab, we'll add the test step for our application.
 
 **Step 2:-** Add the `flutter step` in your job template.
 
-## flutter step
-
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/54a420b9-9848-4473-80e7-f5a54b7110c2)&nbsp;
+
+## Linting
+
+Linting is the process of analyzing and checking source code for potential errors, bugs, or stylistic issues.
 
 - Select the `analyze` from the drop down and then `Save` it.
 
-We are using it for linting.
-
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/d4fc066d-cc1d-4dd8-b4d7-3a9a01ffe31e)&nbsp;
 
-- Select the `test -v` from the drop down and then `Save` it.
+## Unit Test
 
-We are using it for testing our apk.
+Unit testing is a software testing technique that involves testing individual units or components of a software application in isolation.
+
+- Select the `test -v` from the drop down and then `Save` it.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/cae3bdeb-a417-4057-b9dd-43d008a65c36)&nbsp;
 
