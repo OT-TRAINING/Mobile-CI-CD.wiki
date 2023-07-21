@@ -20,12 +20,18 @@ We have a Step created in our Ecosystem which will Gather and install all the re
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/b333afb7-0df5-47e8-8856-cf3684ac38b8)
 
-**Step 3:-** Let's configure the flutter step and to do so just select `pub get` from the drop down and click on Save.
+**Step 3:-** Let's configure the flutter step and to do so just select **pub get** from the drop down and click on Save.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/e903a40f-ebb3-4acc-8e6f-7dad0d2c10e5)
 
 **Step 4:-** Now your Job template should look like this.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/d8ecf8ff-2396-474f-9325-25db266dd9bd)
+
+**Perfect Lets Run Our Job and see things in action what say...**
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/203ae341-b9e0-4aa5-93ab-1cd2b0395ebc)
+
+Hurraaayyy All dependencies are now Installed...
 
 
