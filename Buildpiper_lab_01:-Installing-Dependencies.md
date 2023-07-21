@@ -29,26 +29,28 @@ In this section we will create the job template.
 
 ![Screenshot 2023-07-19 193120](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/d1eb9a69-64c0-4848-a949-bd65c5d602ca)&nbsp;
 
-**Note:-** Whenever we create a new Job Template it comes with default set of steps as you can see it below. For this application, we need to remove certain steps.
+**Step 5:-** Whenever we create a new Job Template it comes with default set of steps as you can see it below. For this application, we need to remove certain steps.
 
 - build_image 
 
-- push_image
+- push_image<br />
 
-**Step 5:-** Click on `Add new step`.
+![Screenshot 2023-07-21 201644](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/7abeb560-9488-4888-a6e8-7943f7b4fe60)&nbsp;
 
-![Screenshot 2023-07-19 200950](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/300364b0-a728-44f0-908d-c359417c1dc4)&nbsp;
+**Step 6:-** Click on `Add new step`.
 
-**Step 6:-** Add the following steps in your job template.
+![Screenshot 2023-07-21 202313](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/c59a102b-01de-412e-a0ff-6ec8f0ea3047)&nbsp;
 
-- Gitleaks: We are using it for scanning the entire Git history of a repository to find instances where sensitive information, such as passwords, API keys, access tokens, and other confidential data, might have been unintentionally committed. For configuring it, edit the step:
+**Step 7:-** Add the following steps in your job template.
+
+## Gitleaks: We are using it for scanning the entire Git history of a repository to find instances where sensitive information, such as passwords, API keys, access tokens, and other confidential data, might have been unintentionally committed. For configuring it, edit the step:
 
 WORKSPACE: /bp/workspace<br />
 FORMAT_ARG: json<br />
 OUTPUT_ARG: gitleaks.json<br />
 SLEEP_DURATION: 5s<br />
 
-- flutter pub get: We are using it for installing the required dependencies for apk package. For configuring it, edit the step:
+## flutter pub get: We are using it for installing the required dependencies for apk package. For configuring it, edit the step:
 
 INSTRUCTION: build apk<br />
 WORKSPACE: /bp/workspace<br />
