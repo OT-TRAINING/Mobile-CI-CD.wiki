@@ -24,7 +24,7 @@ Linting is the process of analyzing and checking source code for potential error
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/d4fc066d-cc1d-4dd8-b4d7-3a9a01ffe31e)&nbsp;
 
-**Step 3:-** Add the `flutter step` in your job template.
+**Step 3:-** Add another `flutter step` in your job template.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/54a420b9-9848-4473-80e7-f5a54b7110c2)&nbsp;
 
