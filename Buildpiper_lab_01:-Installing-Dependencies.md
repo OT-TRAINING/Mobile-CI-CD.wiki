@@ -8,28 +8,28 @@ Prerequisites
 
 ## Before proceeding further, let's understand what Job Template is?<br />
 
-**Job Template (also known as Powerhouse of Buildpiper) is a set of logical operations which we define to perform the CI/CD.**
+Job Template (also known as Powerhouse of Buildpiper) is a set of logical operations which we define to perform the CI/CD.
 
 
 In this section we will create the job template. 
 
-**Step 1:-** Use provided Buildpiper credentials to `Sign In`.
+## **Step 1:-** Use provided Buildpiper credentials to `Sign In`.
 
 ![Screenshot 2023-07-19 191106](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/a5291baf-725c-40dd-9828-f7f4c9b3d542)&nbsp;
 
-**Step 2:-** Click on your teamname application then go to `Job Templates` and click on `New Job Templates`.
+## **Step 2:-** Click on your teamname application then go to `Job Templates` and click on `New Job Templates`.
 
 ![Screenshot 2023-07-19 192335](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/c872c26f-5bd4-4d50-bc81-f6182df1fdfb)&nbsp;
 
-**Step 3:-** Enter the `template name` and `template description`. Click on `Save`.
+## **Step 3:-** Enter the `template name` and `template description`. Click on `Save`.
 
 ![Screenshot 2023-07-19 192754](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/bb00ddf3-730f-4af1-af2d-a109ef8fe0f7)&nbsp;
  
-**Step 4:-** Once template is created, click on `Edit` button. By this way, you can able to add/configure new steps in a job template.
+## **Step 4:-** Once template is created, click on `Edit` button. By this way, you can able to add/configure new steps in a job template.
 
 ![Screenshot 2023-07-19 193120](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/d1eb9a69-64c0-4848-a949-bd65c5d602ca)&nbsp;
 
-**Step 5:-** Whenever we create a new Job Template it comes with default set of steps as you can see it below. For this application, we need to remove certain steps.
+## **Step 5:-** Whenever we create a new Job Template it comes with default set of steps as you can see it below. For this application, we need to remove certain steps.
 
 - build_image 
 
@@ -37,11 +37,11 @@ In this section we will create the job template.
 
 ![Screenshot 2023-07-21 201644](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/7abeb560-9488-4888-a6e8-7943f7b4fe60)&nbsp;
 
-**Step 6:-** Click on `Add new step`.
+## **Step 6:-** Click on `Add new step`.
 
 ![Screenshot 2023-07-21 202313](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/c59a102b-01de-412e-a0ff-6ec8f0ea3047)&nbsp;
 
-**Step 7:-** Add the following steps in your job template.
+## **Step 7:-** Add the following steps in your job template.
 
 ## Gitleaks: We are using it for scanning the entire Git history of a repository to find instances where sensitive information, such as passwords, API keys, access tokens, and other confidential data, might have been unintentionally committed. For configuring it, edit the step:
 
