@@ -23,5 +23,13 @@ Lets run the Job..
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/50a3edcc-9ebe-4a7d-94e7-cc30e6b9bfab)
 
+** Lets see the published Artifact Go to service overview and click on workspace.
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/2d00ebc2-2a0e-4a45-84a8-120d56b88986)
+
+Here you can see the Published apk Congratulations....
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/f3b00bd4-b95a-4067-96ff-9499135e0884)
+
 
 
