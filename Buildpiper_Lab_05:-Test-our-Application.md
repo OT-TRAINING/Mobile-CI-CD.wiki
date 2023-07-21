@@ -51,4 +51,6 @@ See the instruction for differentiating every flutter step.
 
 **Step 3:-** Now trigger the build.
 
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/352e4cde-ff56-482a-90b9-5d82bb4c619e)&nbsp;
+
 Hurrayy!!! Successfully Test Job Triggered.....
