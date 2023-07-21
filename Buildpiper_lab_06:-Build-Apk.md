@@ -4,8 +4,6 @@ Prerequisites
 
 - Successful completion of Lab 05.
 
-## Let's Begin
-
 In this section of the lab, we'll add the build step for our application.
 
 **Step 1:-** Click on your teamname application then go to `Job Templates` and click on `Edit` button.
