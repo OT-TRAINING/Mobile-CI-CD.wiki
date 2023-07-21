@@ -10,53 +10,22 @@ A software dependency is a relationship between software components where one co
 
 ## Let's Begin
 
+We have a Step created in our Ecosystem which will Gather and install all the required Dependencies of our code accordingly, so lets add that step in our Job Template and see things into actions...
+
+**Step 1:-** Go to Your Job Template and Click on Edit Icon and Click on Add Step
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/038cc152-a4c1-47f8-ab40-c84191241fd8)
+
+**Step 2:-** Search for flutter step Add the flutter step steps in our job template.
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/b333afb7-0df5-47e8-8856-cf3684ac38b8)
+
+**Step 3:-** Let's configure the flutter step and to do so just select **pub get** from the drop down and click on Save.
+
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/e903a40f-ebb3-4acc-8e6f-7dad0d2c10e5)
+
+**Step 4:-** Now your Job template should look like this.
+
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/d8ecf8ff-2396-474f-9325-25db266dd9bd)
 
 
-In this section of the lab, we'll publish our Apk in workspace.
-
-**Step 1:-** Click on your teamname application then go to `Job Templates` and click on `Edit` button.
-
-![Screenshot 2023-07-19 193120](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/d1eb9a69-64c0-4848-a949-bd65c5d602ca)&nbsp;
-
-**Step 2:-** Add the step in your job template and `Save` it.
-
-- workspace publisher: We are using it for publishing the workspace. For configuring it, edit the step:
-```
-SLEEP_DURATION: 5s
-
-EXECUTION_DIR: /bp/execution_dir
-
-FOLDER_TO_BE_COPIED: build/app/outputs/flutter-apk/app-release.apk
-
-WORKSPACE: /bp/workspace
-```
-
-- Slack Notify: We are using it for notification.
-
-```
-BODY: {     "blocks": [         {             "type": "divider"         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "Your build has been *{{LAST_ACTIVITY_SUB_TASK_STATUS}}*"             }         },         {             "type": "divider"         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Build Status*"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Service Name*: {{COMPONENT_NAME}}"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Service Environment*: {{PROJECT_ENV_NAME}}"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Task Status*: {{LAST_ACTIVITY_SUB_TASK_STATUS}}"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Image Tag*: {{BUILD_IMAGE_NAME}}:{{BUILD_REPOSITORY_TAG}}"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*View Logs*"             },             "accessory": {                 "type": "button",                 "text": {                     "type": "plain_text",                     "text": "Click Here",                     "emoji": true                 },                 "value": "click_me_123",                 "url": "{{DNS_URI}}/logs?global_task_id={{GLOBAL_TASK_ID}}",                 "action_id": "button-action"             }         }     ] }
-{     "blocks": [         {             "type": "divider"         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "Your build has been *{{LAST_ACTIVITY_SUB_TASK_STATUS}}*"             }         },         {             "type": "divider"         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Build Status*"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Service Name*: {{COMPONENT_NAME}}"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Service Environment*: {{PROJECT_ENV_NAME}}"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Task Status*: {{LAST_ACTIVITY_SUB_TASK_STATUS}}"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*Image Tag*: {{BUILD_IMAGE_NAME}}:{{BUILD_REPOSITORY_TAG}}"             }         },         {             "type": "section",             "text": {                 "type": "mrkdwn",                 "text": "*View Logs*"             },             "accessory": {                 "type": "button",                 "text": {                     "type": "plain_text",                     "text": "Click Here",                     "emoji": true                 },                 "value": "click_me_123",                 "url": "{{DNS_URI}}/logs?global_task_id={{GLOBAL_TASK_ID}}",                 "action_id": "button-action"             }         }     ] }​
-
-SLACK_HOOK_URL: <Enter your Incoming Webhook URL>
-
-DNS_URI: https://app.buildpiper.io
-
-COMPONENT_NAME: $COMPONENT_NAME
-
-BUILD_IMAGE_NAME: BUILD_IMAGE_NAME
-
-PROJECT_ENV_NAME: $PROJECT_ENV_NAME
-
-BUILD_REPOSITORY_TAG: BUILD_REPOSITORY_TAG
-
-LAST_ACTIVITY_SUB_TASK_STATUS: $LAST_ACTIVITY_SUB_TASK_STATUS
-```
-
-**Note:-** Follow the below image for rearranging the step.
-
-![Screenshot 2023-07-21 183859](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/e757e01a-5001-4aa9-bcbe-df9d45d4be0e)&nbsp;
-
-**Step 3:-** Now trigger the build.
-
-## Bravo!!! Successfully Apk Published.....
