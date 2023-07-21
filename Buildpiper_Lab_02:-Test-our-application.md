@@ -1,4 +1,3 @@
-# Test our Application
 
 Wouldn't be that great to test our code first before building our Apk.
 
