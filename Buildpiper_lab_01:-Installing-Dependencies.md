@@ -42,9 +42,15 @@ INSTRUCTION: build apk<br />
 WORKSPACE: /bp/workspace<br />
 PUB_CACHE: /bp/workspace/.pub-cache<br />
 
+- flutter analyze: 
+
+INSTRUCTION: build apk<br />
+WORKSPACE: /bp/workspace<br />
+PUB_CACHE: /bp/workspace/.pub-cache<br />
+
 **Note:-** Always when an application has been provided. It comes up with the default template. For this application, we need to remove build image and push image step and follow the below image for rearranging the step.
 
-![Screenshot 2023-07-21 120405](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/1bd10d1d-67c8-412f-9951-510a1b92b36b)
+![Screenshot 2023-07-21 174916](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/f9cd37a4-dfa3-4f09-a2fe-429d3b6fa135)&nbsp;
 
 ## Follow the steps below for onboarding the application.
 
