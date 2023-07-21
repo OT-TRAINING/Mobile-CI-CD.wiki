@@ -7,7 +7,7 @@ Prerequisites
 
 - Service Onboarded
 
-## Before proceeding further, let's understand what Job Template is?<br />
+Before proceeding further, let's understand what Job Template is?<br />
 
 Job Template (also known as powerhouse of Buildpiper) is a set of logical operations which we define to perform the CI/CD.
 
@@ -62,4 +62,4 @@ After removing the Jobs. Your template would look like this.
 
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/9878225b-3e51-488a-9c74-dfaa0ab4c34b)&nbsp;
 
-## Hurrayy!!! Successfully Test Job Triggered.....
+Hurrayy!!! Successfully Test Job Triggered.....
