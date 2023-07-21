@@ -8,7 +8,8 @@ Prerequisites for this Lab:-
 
 A software dependency is a relationship between software components where one component relies on the other to work properly. For example, if a software application uses a library to query a database, the application depends on that library.
 
-## Let's Begin
+## Dependencies
+Let's Begin
 
 We have a Step created in our Ecosystem which will Gather and install all the required Dependencies of our code accordingly, so lets add that step in our Job Template and see things into actions...
 
