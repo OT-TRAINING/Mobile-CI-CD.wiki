@@ -21,9 +21,13 @@ In this section of the lab, we'll create the test step for our application.
 
 - flutter test: We are using it to test our apk package. For configuring it, edit the step:
 
-INSTRUCTION: build apk<br />
-WORKSPACE: /bp/workspace<br />
-PUB_CACHE: /bp/workspace/.pub-cache<br />
+```
+INSTRUCTION: build apk
+
+WORKSPACE: /bp/workspace
+
+PUB_CACHE: /bp/workspace/.pub-cache
+```
 
 **Note:-** Follow the below image for rearranging the step.
 
