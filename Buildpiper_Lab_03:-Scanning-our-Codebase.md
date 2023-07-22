@@ -25,9 +25,9 @@ WORKSPACE: /bp/workspace
 FORMAT_ARG: json
 OUTPUT_ARG: gitleaks.json
 SLEEP_DURATION: 5s
+VALIDATION_FAILURE_ACTION: WARNING
 ```
-
-![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/47456364-e17c-48c8-8f11-76108c4565cc)&nbsp;
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/09df53ec-d910-47e4-a68e-dce26b44babb)&nbsp;
 
 **Perfect Lets Run Our Job and see what happens..**
 
