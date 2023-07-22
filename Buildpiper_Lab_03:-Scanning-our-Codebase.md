@@ -29,9 +29,9 @@ VALIDATION_FAILURE_ACTION: WARNING
 ```
 ![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/09df53ec-d910-47e4-a68e-dce26b44babb)&nbsp;
 
-**Perfect Lets Run Our Job and see what happens..**
+**Perfect, Lets Run Our Job and see what happens.**
 
-![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/133739587/5ab7bc9c-c780-433e-9804-7cee71702010)
+![image](https://github.com/OT-TRAINING/Mobile-CI-CD/assets/138808639/a1fa9c76-00a8-44e5-8907-ca06b6594c57)&nbsp;
 
 **No Imposter Found Hurraayyy!!!!!**
 
